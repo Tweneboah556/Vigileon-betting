@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <title>Vigilant Betting Tips - Ghana</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            background: #0a0a0a;
+            color: #fff;
+            min-height: 100vh;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #e94560, #ff6b35);
+            padding: 50px 20px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        /* Container */
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Stats */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: -20px;
+        }
+
+        .stat-card {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .stat-number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #e94560;
+        }
+
+        .stat-label {
+            font-size: 10px;
+            opacity: 0.6;
+            margin-top: 3px;
+        }
+
+        /* Today's Tips */
+        .tips-section {
+            background: #1a1a1a;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .tips-section h2 {
+            font-size: 18px;
+            color: #e94560;
+            margin-bottom: 15px;
+        }
+
+        .tip-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .tip-match {
+            font-size: 14px;
+        }
+
+        .tip-odds {
+            font-size: 14px;
+            color: #00c853;
+            font-weight: bold;
+        }
+
+        .vip-tag {
+            background: #e94560;
+            padding: 2px 10px;
+            border-radius: 10px;
+            font-size: 10px;
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+            margin: 10px 0;
+        }
+
+        .btn-telegram {
+            background: #0088cc;
+            color: white;
+        }
+
+        .btn-telegram:active {
+            opacity: 0.8;
+        }
+
+        .btn-vip {
+            background: linear-gradient(135deg, #e94560, #ff6b35);
+            color: white;
+        }
+
+        .btn-vip:active {
+            opacity: 0.8;
+        }
+
+        .btn-momo {
+            background: #1a1a1a;
+            color: #00c853;
+            border: 1px solid #00c853;
+        }
+
+        /* Payment Section */
+        .payment-section {
+            background: #1a1a1a;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid rgba(0,200,83,0.2);
+        }
+
+        .payment-section h2 {
+            font-size: 16px;
+            color: #00c853;
+            margin-bottom: 10px;
+        }
+
+        .payment-detail {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            font-size: 14px;
+        }
+
+        .payment-label {
+            opacity: 0.6;
+        }
+
+        .payment-value {
+            font-weight: bold;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 11px;
+            opacity: 0.4;
+        }
+
+        /* How it works */
+        .how-section {
+            background: #1a1a1a;
+            border-radius: 16px;
+            padding: 20px;
+            margin: 20px 0;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .how-step {
+            display: flex;
+            gap: 15px;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .how-number {
+            background: #e94560;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .how-text {
+            font-size: 14px;
+        }
+
+        /* Social proof */
+        .testimonial {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 3px solid #e94560;
+        }
+
+        .testimonial-text {
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        .testimonial-name {
+            font-size: 12px;
+            opacity: 0.6;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>⚡ Vigilant Betting Tips</h1>
+        <p>#1 Betting Tips in Ghana • 70% Win Rate</p>
+        <div class="badge">🔥 4,200+ Happy Bettors</div>
+    </div>
+
+    <div class="container">
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">70%</div>
+                <div class="stat-label">Win Rate</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">1,240</div>
+                <div class="stat-label">Tips Sent</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">₵10</div>
+                <div class="stat-label">VIP / Day</div>
+            </div>
+        </div>
+
+        <!-- Today's Tips -->
+        <div class="tips-section">
+            <h2>🔥 Today's Free Tips</h2>
+            
+            <div class="tip-item">
+                <span class="tip-match">🇬🇭 Hearts vs Kotoko</span>
+                <span class="tip-odds">BTTS @ 1.75</span>
+            </div>
+            <div class="tip-item">
+                <span class="tip-match">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Man Utd vs Arsenal</span>
+                <span class="tip-odds">Over 2.5 @ 1.85</span>
+            </div>
+            <div class="tip-item">
+                <span class="tip-match">🇪🇸 Real Madrid vs Barcelona</span>
+                <span class="tip-odds">Real Madrid Win @ 1.90</span>
+            </div>
+            <div class="tip-item" style="border-bottom: none;">
+                <span class="tip-match">🇫🇷 PSG vs Marseille</span>
+                <span class="tip-odds">PSG Win @ 1.65</span>
+            </div>
+
+            <div style="text-align: center; margin-top: 15px;">
+                <span class="vip-tag">💎 VIP gets 5 more tips</span>
+            </div>
+        </div>
+
+        <!-- Telegram Button -->
+        <a href="https://t.me/Vigilantbot" class="btn btn-telegram">
+            📲 Get Tips on Telegram
+        </a>
+
+        <!-- VIP Section -->
+        <div class="tips-section" style="border-color: #e94560;">
+            <h2>💎 VIP Subscription</h2>
+            <p style="font-size: 14px; opacity: 0.8; margin-bottom: 15px;">
+                Get 5-10 expert predictions daily at 6:00 AM
+            </p>
+            <div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <span>✅ 70%+ Win Rate</span>
+                <span>✅ Live Match Updates</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
+                <span>✅ 5-10 Tips Daily</span>
+                <span>✅ WhatsApp Support</span>
+            </div>
+            <div style="display: flex; justify-content: space-between; padding: 10px 0;">
+                <span>✅ Early Morning Delivery</span>
+                <span>✅ Expert Analysis</span>
+            </div>
+            
+            <a href="https://t.me/Vigilantbot" class="btn btn-vip" style="margin-top: 15px;">
+                💎 Subscribe Now - ₵10/Day
+            </a>
+        </div>
+
+        <!-- Payment Section -->
+        <div class="payment-section">
+            <h2>💰 Payment Details</h2>
+            <div class="payment-detail">
+                <span class="payment-label">Mobile Money</span>
+                <span class="payment-value">0594847232</span>
+            </div>
+            <div class="payment-detail">
+                <span class="payment-label">Name</span>
+                <span class="payment-value">Twenenboah Gideon</span>
+            </div>
+            <div class="payment-detail">
+                <span class="payment-label">Amount</span>
+                <span class="payment-value">₵10 / Day</span>
+            </div>
+            <div class="payment-detail" style="border-bottom: none;">
+                <span class="payment-label">Network</span>
+                <span class="payment-value">MTN / Vodafone / Telecel</span>
+            </div>
+        </div>
+
+        <!-- How It Works -->
+        <div class="how-section">
+            <h2>📌 How It Works</h2>
+            <div class="how-step">
+                <div class="how-number">1</div>
+                <div class="how-text">Send <strong>/free</strong> to our bot for daily tips</div>
+            </div>
+            <div class="how-step">
+                <div class="how-number">2</div>
+                <div class="how-text">Send <strong>/vip</strong> to see payment details</div>
+            </div>
+            <div class="how-step">
+                <div class="how-number">3</div>
+                <div class="how-text">Pay ₵10 via MoMo to <strong>0594847232</strong></div>
+            </div>
+            <div class="how-step" style="border-bottom: none;">
+                <div class="how-number">4</div>
+                <div class="how-text">Get VIP access & start winning! 🏆</div>
+            </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="how-section">
+            <h2>⭐ What People Say</h2>
+            <div class="testimonial">
+                <div class="testimonial-text">"I've been using this bot for 2 weeks. Won over ₵500 already!"</div>
+                <div class="testimonial-name">— Kwame A. (Accra)</div>
+            </div>
+            <div class="testimonial" style="border-left-color: #00c853;">
+                <div class="testimonial-text">"The VIP tips are accurate. Best ₵10 I spend daily."</div>
+                <div class="testimonial-name">— Sarah M. (Kumasi)</div>
+            </div>
+            <div class="testimonial" style="border-left-color: #ff6b35; margin-bottom: 0;">
+                <div class="testimonial-text">"Finally a reliable betting source in Ghana. Highly recommend!"</div>
+                <div class="testimonial-name">— Kofi B. (Tema)</div>
+            </div>
+        </div>
+
+        <!-- Quick Contact Button -->
+        <a href="https://t.me/Vigilantbot" class="btn btn-momo">
+            📞 Contact on Telegram
+        </a>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2024 Vigilant Betting Tips • Ghana</p>
+            <p style="margin-top: 5px;">Bet responsibly. 18+ only.</p>
+        </div>
+    </div>
+
+</body>
+</html>
